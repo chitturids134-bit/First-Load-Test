@@ -1,0 +1,7 @@
+node_modules/
+.env
+dist/
+report_*.json
+*.json.gz
+server/post_body.json
+server/baseline_*.json
